@@ -10,7 +10,7 @@ const app = express()
 
 // ─── Middlewares globaux ───────────────────────
 app.use(cors({
-  origin: '*',
+  origin: process.env.FRONTEND_URL || '*',
   credentials: false,
 }))
 app.use(express.json())
